@@ -1,0 +1,23 @@
+Run #1 - 2026-02-01 22:47:34
+Run 1: starting EWMA replication pipeline
+Run #2 - 2026-02-01 22:48:31
+Run 2: starting EWMA replication pipeline
+Loaded returns: 1994-01-04 to 2020-12-31
+Saved Table 2 to C:\proga\QCA\ewma_forecasting\plots_tables\table2_exploratory.csv
+Saved MSE curve to C:\proga\QCA\ewma_forecasting\plots_tables\mse_by_lambda_T5.csv
+Saved MSE curve to C:\proga\QCA\ewma_forecasting\plots_tables\mse_by_lambda_T10.csv
+Saved MSE curve to C:\proga\QCA\ewma_forecasting\plots_tables\mse_by_lambda_T21.csv
+Saved lambda summary to C:\proga\QCA\ewma_forecasting\plots_tables\lambda_star_summary.csv
+Saved time-varying lambda series to C:\proga\QCA\ewma_forecasting\plots_tables\lambda_star_timevarying_T21.csv
+Run #3 - 2026-02-01 22:49:06
+Run 3: starting EWMA replication pipeline
+Loaded returns: 1994-01-04 to 2020-12-31
+Saved Table 2 to C:\proga\QCA\ewma_forecasting\plots_tables\table2_exploratory.csv
+Saved MSE curve to C:\proga\QCA\ewma_forecasting\plots_tables\mse_by_lambda_T5.csv
+Saved MSE curve to C:\proga\QCA\ewma_forecasting\plots_tables\mse_by_lambda_T10.csv
+Saved MSE curve to C:\proga\QCA\ewma_forecasting\plots_tables\mse_by_lambda_T21.csv
+Saved lambda summary to C:\proga\QCA\ewma_forecasting\plots_tables\lambda_star_summary.csv
+Saved time-varying lambda series to C:\proga\QCA\ewma_forecasting\plots_tables\lambda_star_timevarying_T21.csv
+Saved Table 3 to C:\proga\QCA\ewma_forecasting\plots_tables\table3_timevarying_dm.csv
+Saved plots to plots_tables/
+Pipeline completed
